@@ -28,8 +28,8 @@ export const MONEY_VALUES = {
   '200zł': 200,
   '500zł': 500,
   EUR: 4.76,
-  USD: 4.45,
   GBP: 5.36,
+  USD: 4.45,
 };
 
 export const MONEY_AMOUNTS_VALUES = {
@@ -49,14 +49,14 @@ export const MONEY_AMOUNTS_VALUES = {
   count_200zl: '200zł',
   count_500zl: '500zł',
   amount_EUR: 'EUR',
-  amount_USD: 'USD',
   amount_GBP: 'GBP',
+  amount_USD: 'USD',
 };
 
 export const FOREIGN_AMOUNTS_KEYS: ForeignAmountsKeys[] = [
   'amount_EUR',
-  'amount_USD',
   'amount_GBP',
+  'amount_USD',
 ];
 
 export const ZLOTY_AMOUNTS_KEYS: ZlotyAmountsKeys[] = [

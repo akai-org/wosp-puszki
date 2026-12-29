@@ -22,8 +22,8 @@ export const Footer: FC<Props> = ({ exchangeRates }) => {
       </Space>
       <Space id="rescale" className={s.exchangeRate}>
         kursy: <ExchangeRate exchangeName="eur" exchangeRate={exchangeRates.EUR} /> |
-        <ExchangeRate exchangeName="usd" exchangeRate={exchangeRates.USD} /> |
-        <ExchangeRate exchangeName="gbp" exchangeRate={exchangeRates.GBP} />
+        <ExchangeRate exchangeName="gbp" exchangeRate={exchangeRates.GBP} /> |
+        <ExchangeRate exchangeName="usd" exchangeRate={exchangeRates.USD} />
       </Space>
     </Space>
   );

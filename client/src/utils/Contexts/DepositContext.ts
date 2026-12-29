@@ -19,8 +19,8 @@ const clearBoxDataValues = {
     count_200zl: null,
     count_500zl: null,
     amount_EUR: null,
-    amount_USD: null,
     amount_GBP: null,
+    amount_USD: null,
   },
   comment: '',
   additional_comment: ''

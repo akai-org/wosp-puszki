@@ -101,7 +101,7 @@ export const DepositBoxForm = ({ boxId, editMode, autofill }: DepositBoxFormProp
 
   const inputs: JSX.Element[] = amounts.map((key, index) => {
     const value: string = values[index];
-    const foreign = ['amount_EUR', 'amount_USD', 'amount_GBP'];
+    const foreign = ['amount_EUR', 'amount_GBP', 'amount_USD'];
     return (
       <Form.Item style={{ marginBottom: 0 }} key={key}>
         <InputNumberBox
