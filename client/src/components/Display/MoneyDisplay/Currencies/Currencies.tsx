@@ -8,9 +8,9 @@ export const Currencies = () => {
 
   const collectedCurrencies: Record<currencies, string> = {
     pln: parseMoney(data.amount_PLN, 'pln'),
-    usd: parseMoney(data.amount_USD, 'usd'),
     eur: parseMoney(data.amount_EUR, 'eur'),
     gbp: parseMoney(data.amount_GBP, 'gbp'),
+    usd: parseMoney(data.amount_USD, 'usd'),
   };
 
   return (

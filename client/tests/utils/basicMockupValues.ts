@@ -52,8 +52,8 @@ export const baseDepositContextValues = {
       count_200zl: 0,
       count_500zl: 0,
       amount_EUR: 0,
-      amount_USD: 0,
       amount_GBP: 0,
+      amount_USD: 0,
     },
   },
 };
