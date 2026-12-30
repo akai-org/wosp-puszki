@@ -20,9 +20,13 @@ interface Props {
 export const InnerLayout: FC<Props> = ({ links, hideNavbar, showFooter = false }) => {
   const { roles } = useAuthContext();
   const { countedBy } = useCountedByContext();
-  const layoutHeader = hideNavbar ? null : (
+
+  const filteredLinks = filterLinksByPermission(links, roles);
+  const shouldHideNavbar = hideNavbar || (filteredLinks.length <= 1)
+
+  const layoutHeader = shouldHideNavbar ? null : (
     <Layout.Header className={s.customNavbar}>
-      <Navbar links={filterLinksByPermission(links, roles)} />
+      <Navbar links={filteredLinks} />
     </Layout.Header>
   );
 
